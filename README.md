@@ -1,6 +1,6 @@
 ![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
 <h1 align="center">Hi There!👋 Joel here </h1>
-<h3 align="center">Coding is cool..... really cool</h3>
+<h3 align="center">Coding is cool, really cool!</h3>
 
 - 🌱 My name is Joel and I’m currently working on **Complex Agentic RAG systems**
 - 💬 Am also an A-level student at Crucible Lusaka.
