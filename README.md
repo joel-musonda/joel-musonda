@@ -4,13 +4,13 @@ I love to train deep neural nets.
 
 ## Personal details
 
-- **Role:**
-- **Location:**
-- **Focus:**
-- **Interests:**
+- **Role:** Software Developer
+- **Location:** Kitwe, Zambia
+- **Focus:** Deep learning and neural networks
+- **Interests:** Training deep neural networks, machine learning
 
 ## Contact
 
-- **Email:** you@example.com
-- **LinkedIn:** https://www.linkedin.com/in/your-handle
+- **Website:** https://joelmusonda.vercel.app/
+- **Email:** joel1musonda2@gmail.com
 - **GitHub:** https://github.com/joel-musonda
