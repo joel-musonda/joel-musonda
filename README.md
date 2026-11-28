@@ -10,6 +10,6 @@ Python · JavaScript · TypeScript · C++ · HTML · CSS · React · Node.js · 
 
 ## Find me
 
+- Website: [joelmusonda.vercel.app](https://joelmusonda.vercel.app/)
 - GitHub: [@joel-musonda](https://github.com/joel-musonda)
-- Instagram: [@joel.thegr8t](https://instagram.com/joel.thegr8t)
 - Email: [joel1musonda2@gmail.com](mailto:joel1musonda2@gmail.com)
