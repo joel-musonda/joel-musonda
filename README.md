@@ -1,21 +1,8 @@
 # Hi, I'm Joel 👋
 
-I'm an A-level student at Crucible Lusaka. I build AI projects and I'm currently working on agentic RAG systems.
+A Computer Programmer, writer and aspiring AI Researcher. I'm fascinated by neural networks, human-computer interaction and deep learning. AI is going to change the way we work, learn, and create. Can we build it to continuously perceive the world, learn from it, and make decisions based on that knowledge? Can we proliferate it to every human being on the planet so we all have access to the same knowledge and information?
 
-I'm interested in AI, machine learning, computer vision, discrete maths, quantum computing, and economics — and how combining them can help answer big questions.
-
-## Projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| Nzelu AI | A precise, empathetic AI companion for students and researchers | Python, LangChain, Pinecone, Gemini, Streamlit |
-| Scribe AI | An AI chatbot you can use in local languages (Bemba and Nyanja) | Python, Gemini, ElevenLabs, React |
-| Learnscape | A VR app for running chemistry experiments with virtual equipment | Unity, C++, Blender, React |
-| Masterpi Robot | An autonomous robot that plants, waters, and harvests crops (UN AI for Good) | Python, Raspberry Pi, Claude |
-| Flagellar Motor Detection | Web ML models that find flagellar motors in 3D bacterial tomograms | React, Three.js, OpenAI, TensorFlow, Python |
-| SpeechAssist | A web app that helps people with speech impairments communicate | React, Node, ElevenLabs, Tailwind |
-| React To-Do App | A to-do list that saves items for the session | React, CSS |
-| MovieSearch | A movie search app that matches on meaning, not just keywords | React, Tailwind, OMDB API |
+I'm working on agent AI.
 
 ## Languages and tools
 
